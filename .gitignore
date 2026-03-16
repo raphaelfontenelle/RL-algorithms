@@ -5,3 +5,4 @@ runs/
 saves/
 videos/
 *.pt
+output/
